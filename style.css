@@ -210,7 +210,7 @@ body::after { right: -50px; bottom: 8%; font-size: 240px; transform: rotate(18de
   border-radius: 28px;
   background: rgba(255,220,228,.72);
   box-shadow: 0 0 45px rgba(255,145,170,.5);
-  animation: arrive 1s ease both;
+  animation: heart-arrive 1s ease both;
 }
 #akibwa {
   display: block;
@@ -246,3 +246,5 @@ body::after { right: -50px; bottom: 8%; font-size: 240px; transform: rotate(18de
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+@keyframes heart-arrive { from { opacity: 0; scale: .96; } to { opacity: 1; scale: 1; } }
