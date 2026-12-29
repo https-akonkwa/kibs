@@ -1,34 +1,45 @@
-﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-
+<!doctype html>
+<html lang="en">
 <head>
-<meta name="viewport" content="text/html; charset=utf-8; width=device-width; initial-scale=1.0" http-equiv="Content-Type" />
-<title>proposal</title>
-<link href="style.css" rel="stylesheet" type="text/css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2b111b">
+  <title>A question for you</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
+<body class="question-page">
+  <audio src="media/audio.mp3" loop autoplay></audio>
+  <header id="topbar">
+    <span id="logo"><span class="heart">♥</span> FLIGHT DECK <span class="heart">♥</span></span>
+    <span id="status">STATUS: SEEKING CO-PILOT</span>
+  </header>
 
-<body>
-<audio src="media/audio.mp3" loop autoplay></audio>
-<div id="topbar">
-  <span id="logo"><span class="heart">&hearts;</span> FLIGHT DECK 
-  <span class="heart">&hearts;</span></span>
-  <span id="status">STATUS: SEEKING CO-PILOT</span>
-</div>
-<div id="card"><h1>I don't want to fly solo anymore.<br>Will you be my girlfriend?</br></h1>
-<span class="outer">&hearts;<span class="inner">&hearts;</span></span>
-<span class="outer">&hearts;<span class="inner">&hearts;</span></span>
-<span class="outer">&hearts;<span class="inner">&hearts;</span></span>
-<p>By clicking yes you agree to having your man (me) stick by you always and forever in Jesus' name</p>
-<a href="fireworks.html"><button id="yes">YESSSSS</button></a>
-<a><button id="no">No</button></a>
-<div id="footer">
-  <span class="footheart">&hearts;</span>
-  <span class="line"></span>
-  <span id="foottext">YOU &amp; ME &bull; FOREVER FLIGHT</span>
-  <span class="line"></span>
-  <span class="footheart">&hearts;</span>
-</div></div>
-<a href="index.html"><button id="back2"> go back</button></a>
+  <main id="card" class="question-card">
+    <div class="eyebrow"><span></span> ONE LITTLE QUESTION <span></span></div>
+    <div class="question-hearts" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span></div>
+    <h1>I don't want to fly solo anymore.<br>Will you be my girlfriend?</h1>
+    <p>By clicking yes you agree to having your man (me) stick by you always and forever in Jesus' name</p>
+    <div class="answer-actions">
+      <a class="answer-button yes-button" href="fireworks.html">YESSSSS</a>
+      <button class="answer-button no-button" id="no" type="button">No</button>
+    </div>
+    <footer id="footer">
+      <span class="footheart">♥</span>
+      <span class="line"></span>
+      <span id="foottext">YOU &amp; ME • FOREVER FLIGHT</span>
+      <span class="line"></span>
+      <span class="footheart">♥</span>
+    </footer>
+  </main>
+  <a class="nav-link back-link" href="index.html"><span aria-hidden="true">←</span> <span>Go back</span></a>
+  <script>
+    const noButton = document.getElementById('no');
+    noButton.addEventListener('click', () => {
+      noButton.textContent = 'Are you sure?';
+    });
+  </script>
 </body>
-
 </html>
